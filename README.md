@@ -20,9 +20,7 @@ Also available at [nukepedia.com/tools/gizmos/image/flux-2-klein-4b](https://www
 ### Properties
 Connect an input and a reference image to the node. Enter your image editing prompt, and press the button to encode it. Control the strength of the edit via the prompt. With distilled FLUX 2 Klein, steps and guidance are hardcoded at `steps=4` and `cfg=1`.    
 
-The built-in tokenizer saves its output in animation curves, and all encoded text is handed downstream as pixel data, via Nuke layers.   
-
-
+The built-in tokenizer saves its output in animation curves, and all encoded text is handed downstream as pixel data, via Nuke layers.
 ![Properties](https://raw.githubusercontent.com/andreaskrein/andreaskrein.github.io/master/assets/flux-2-klein-4B-for-Nuke.png)
 ### Example
 <img src="https://raw.githubusercontent.com/andreaskrein/andreaskrein.github.io/master/assets/teapot.jpeg" width="256"><img src="https://raw.githubusercontent.com/andreaskrein/andreaskrein.github.io/master/assets/radiolaria.jpeg" width="256">
